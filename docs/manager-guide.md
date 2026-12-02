@@ -86,3 +86,6 @@ Options 2–4 all open the same Approvals app, just in different places. From an
 
 > **Nothing disappears**
 > Every decision stays in the History tab, including ones you made by email.
+> Requests submitted before a manager change stay with the previous manager. The employee will need to resubmit them so they reach their new manager.
+> **Nothing disappears**
+> Every decision stays in the History tab, including ones you made by email.
